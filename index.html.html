@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aman | Web Developer</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, sans-serif;
+      color: #f8fafc;
+      background: #0b1020;
+      line-height: 1.6;
+    }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 18px 8%; background: rgba(11,16,32,.94);
+      border-bottom: 1px solid #26314c;
+    }
+    .logo { font-size: 22px; font-weight: 800; color: #7dd3fc; }
+    nav a { color: #e2e8f0; text-decoration: none; margin-left: 22px; font-size: 14px; }
+    nav a:hover { color: #7dd3fc; }
+    .hero {
+      min-height: 78vh; padding: 90px 8%; display: flex; flex-direction: column;
+      justify-content: center; align-items: flex-start;
+      background: radial-gradient(circle at 80% 20%, #233b68 0, transparent 35%),
+                  linear-gradient(135deg, #0b1020, #111b35);
+    }
+    .tag { color: #7dd3fc; letter-spacing: 3px; text-transform: uppercase; font-size: 13px; }
+    h1 { font-size: clamp(42px, 8vw, 76px); line-height: 1.08; margin: 18px 0; }
+    h1 span { color: #7dd3fc; }
+    .hero p { max-width: 620px; color: #cbd5e1; font-size: 18px; }
+    .btn {
+      display: inline-block; margin-top: 28px; padding: 12px 23px;
+      background: #38bdf8; color: #07111f; border-radius: 8px;
+      text-decoration: none; font-weight: 700;
+    }
+    section { padding: 75px 8%; }
+    .section-title { font-size: 32px; margin-bottom: 18px; }
+    .muted { color: #aab7cc; max-width: 720px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit,minmax(210px,1fr)); gap: 18px; margin-top: 28px; }
+    .card {
+      padding: 24px; background: #121c33; border: 1px solid #293956;
+      border-radius: 14px;
+    }
+    .card h3 { color: #7dd3fc; margin-bottom: 10px; }
+    .contact { background: #101a30; text-align: center; }
+    footer { padding: 22px; text-align: center; color: #93a4bd; border-top: 1px solid #26314c; }
+    @media (max-width: 600px) {
+      header { padding: 15px 5%; flex-direction: column; gap: 10px; }
+      nav a { margin: 0 8px; }
+      .hero, section { padding-left: 6%; padding-right: 6%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">AMAN<span style="color:#fff">.</span></div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="tag">Hello, welcome to my portfolio</div>
+      <h1>I'm <span>Aman Khoda</span><br>Web Developer.</h1>
+      <p>I enjoy creating clean, modern and responsive websites using HTML, CSS and JavaScript.</p>
+      <a class="btn" href="#about">Explore My Website</a>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <p class="muted">Hi! I'm Aman, a student and beginner web developer. I love learning web technologies and turning ideas into simple, useful websites.</p>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">My Skills</h2>
+      <p class="muted">Technologies I am learning and using:</p>
+      <div class="cards">
+        <div class="card"><h3>HTML</h3><p>Building the structure of web pages.</p></div>
+        <div class="card"><h3>CSS</h3><p>Designing layouts, colors and responsive pages.</p></div>
+        <div class="card"><h3>JavaScript</h3><p>Adding interaction and dynamic features.</p></div>
+        <div class="card"><h3>PHP</h3><p>Adding interaction  features.</p></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class="section-title">Let's Connect</h2>
+      <p class="muted" style="margin:0 auto">Thanks for visiting my portfolio website.</p>
+      <a class="btn" href="mailto:your-email@example.com">Email Me</a>
+      <p style="color:#93a4bd;font-size:13px;margin-top:12px">Replace the sample email address with your own.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 Aman · Personal Portfolio</footer>
+  <script>
+    console.log("Welcome to Aman's portfolio!");
+  </script>
+</body>
+</html>
